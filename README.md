@@ -5,16 +5,6 @@
 <br />
 
 <div align="center">
-  <a href="https://github.com/0xeyuel?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-0xeyuel-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects" />
-  </a>
-  <img src="https://img.shields.io/badge/Arch_Linux-Omarchy_·_Hyprland-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack_·_AI_·_Security-10b981?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Focus" />
-</div>
-
-<br />
-
-<div align="center">
   <img src="./assets/terminal.svg" alt="0xeyuel terminal fastfetch" width="100%" />
 </div>
 
@@ -38,11 +28,10 @@
 
 <br />
 
-### GitHub Telemetry
+### Telemetry & Languages
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=0xeyuel&show_icons=true&theme=tokyo_night&hide_border=true&bg_color=0b1120&title_color=38bdf8&icon_color=10b981&text_color=e2e8f0" alt="0xeyuel GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xeyuel&layout=compact&theme=tokyo_night&hide_border=true&bg_color=0b1120&title_color=38bdf8&text_color=e2e8f0" alt="0xeyuel Top Languages" />
+  <img src="./assets/stats.svg" alt="0xeyuel Telemetry and Languages" width="100%" />
 </div>
 
 <br />

@@ -1,0 +1,52 @@
+<svg width="1000" height="175" viewBox="0 0 1000 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38bdf8; }
+    .label { font-family: 'Inter', -apple-system, sans-serif; font-size: 12.5px; fill: #94a3b8; }
+    .val { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #f8fafc; }
+    .small { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; fill: #cbd5e1; }
+  </style>
+
+  <!-- Left Card: Profile Telemetry -->
+  <rect x="0" y="0" width="488" height="175" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="24" y="32" class="title">0xeyuel · PROFILE TELEMETRY</text>
+  <line x1="24" y1="44" x2="464" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="24" y="72" class="label">Public Repositories</text>
+  <text x="464" y="72" text-anchor="end" class="val">4 Active</text>
+
+  <text x="24" y="100" class="label">Primary Domains</text>
+  <text x="464" y="100" text-anchor="end" class="val">Web · AI · Security</text>
+
+  <text x="24" y="128" class="label">Daily Environment</text>
+  <text x="464" y="128" text-anchor="end" class="val">Arch Linux / Hyprland</text>
+
+  <text x="24" y="156" class="label">Availability</text>
+  <text x="464" y="156" text-anchor="end" fill="#10b981" font-family="ui-monospace, monospace" font-size="13" font-weight="700">● Open to Collabs</text>
+
+  <!-- Right Card: Top Languages -->
+  <rect x="512" y="0" width="488" height="175" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="536" y="32" class="title">TOP LANGUAGES</text>
+  <line x1="536" y1="44" x2="976" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Stacked Language Bar -->
+  <rect x="536" y="60" width="440" height="10" rx="5" fill="#1e293b"/>
+  <rect x="536" y="60" width="242" height="10" rx="5" fill="#3178c6"/>
+  <rect x="780" y="60" width="114" height="10" fill="#3572a5"/>
+  <rect x="896" y="60" width="54" height="10" fill="#f1e05a"/>
+  <rect x="952" y="60" width="24" height="10" rx="3" fill="#10b981"/>
+
+  <!-- Legend Grid -->
+  <g transform="translate(536, 96)">
+    <circle cx="6" cy="0" r="5" fill="#3178c6"/>
+    <text x="18" y="4" class="small">TypeScript — 55%</text>
+
+    <circle cx="226" cy="0" r="5" fill="#3572a5"/>
+    <text x="238" y="4" class="small">Python — 26%</text>
+
+    <circle cx="6" cy="30" r="5" fill="#f1e05a"/>
+    <text x="18" y="34" class="small">JavaScript — 13%</text>
+
+    <circle cx="226" cy="30" r="5" fill="#10b981"/>
+    <text x="238" y="34" class="small">Bash / SQL — 6%</text>
+  </g>
+</svg>
