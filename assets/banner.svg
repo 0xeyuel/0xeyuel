@@ -1,0 +1,81 @@
+<svg width="1000" height="240" viewBox="0 0 1000 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 120) rotate(25) scale(340 160)">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 120) rotate(-20) scale(300 150)">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 800; fill: #f8fafc; }
+    .sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 500; fill: #94a3b8; }
+    .tag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 600; fill: #38bdf8; }
+    .muted { font-family: 'JetBrains Mono', ui-monospace, monospace; fill: #475569; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { animation: blink 1.1s infinite; fill: #10b981; }
+  </style>
+
+  <!-- Base Card -->
+  <rect width="1000" height="240" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="240" rx="18" fill="url(#grid)"/>
+  <rect width="1000" height="240" rx="18" fill="url(#glow1)"/>
+  <rect width="1000" height="240" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="998" height="238" rx="17" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="36" y="0" width="928" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- Top status bar -->
+  <circle cx="48" cy="36" r="5" fill="#10b981"/>
+  <text x="64" y="40" font-size="12" class="tag">SYSTEM ONLINE · ARCH LINUX / HYPRLAND</text>
+  <text x="952" y="40" font-size="12" text-anchor="end" class="muted">0x45 0x59 0x55</text>
+
+  <!-- Main Handle -->
+  <text x="48" y="128" font-size="60" letter-spacing="-1.5" class="title">0xeyuel</text>
+  <rect x="314" y="82" width="14" height="50" rx="3" class="cursor"/>
+
+  <!-- Subtitle -->
+  <text x="48" y="168" font-size="17" class="sub">Builder · Full-Stack Engineer · AI Automation &amp; Security Enthusiast</text>
+
+  <!-- Bottom pills -->
+  <g transform="translate(48, 188)">
+    <rect width="128" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+    <text x="64" y="17" font-size="11" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace">TypeScript</text>
+
+    <rect x="140" width="94" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+    <text x="187" y="17" font-size="11" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace">Next.js</text>
+
+    <rect x="246" width="88" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+    <text x="290" y="17" font-size="11" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace">Python</text>
+
+    <rect x="346" width="116" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+    <text x="404" y="17" font-size="11" text-anchor="middle" fill="#34d399" font-family="ui-monospace, monospace">E2E Security</text>
+
+    <rect x="474" width="114" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+    <text x="531" y="17" font-size="11" text-anchor="middle" fill="#818cf8" font-family="ui-monospace, monospace">AI &amp; 3D Web</text>
+  </g>
+
+  <!-- Right decorative geometric emblem -->
+  <g transform="translate(810, 62)" opacity="0.9">
+    <polygon points="70,0 130,35 130,105 70,140 10,105 10,35" fill="#0f172a" stroke="url(#accent)" stroke-width="2"/>
+    <polygon points="70,18 114,44 114,96 70,122 26,96 26,44" fill="none" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <text x="70" y="78" font-size="24" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="800">&lt;/&gt;</text>
+  </g>
+</svg>
